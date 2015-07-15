@@ -33,10 +33,10 @@ git push -u origin master
 
 ## == Bunsen Labs ==
  
-(1) Linux/Unix Kernel
-(2) Debian/GNU OS
-(3) Distro Crunchbang Waldorf
-(4) x-terminal-emulator -T 'Bunsen Labs'
+1. Linux/Unix Kernel 
+2. Debian/GNU OS
+3. Distro Crunchbang Waldorf
+4. x-terminal-emulator -T 'Bunsen Labs'
 
 ***
 ----
