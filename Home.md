@@ -7,41 +7,43 @@ git commit -m "first commit"
 git remote add origin https://github.com/spumigena/an-ark.git
 git push -u origin master
 
-==== Anarkens Direktiv ====
-== AD2015-07-15 22:41:15 ==
+# ====  Anarkens Direktiv ====
+## ==  AD2015-07-15 22:41:15 ==
 
+***
 ----
 
-GHS-COM
+### GHS-COM
 	Dept. Transmission
-PSY-COM
+### PSY-COM
 	FEMMEN
-EU-COM
+### EU-COM
 	Europeiska Kon-federationen
 	Europeiska Federationen
 	Europeiska Unionen
 	
-SWE-COM
+### SWE-COM
 	Göteborgs Universitet
 	Konungariket Sverige
 	Svenska Unionen
-	
+***	
 ----
 
-==== GHS-COM ====
+# ==== GHS-COM ====
 
-== Bunsen Labs ==
-
+## == Bunsen Labs ==
+ 
 (1) Linux/Unix Kernel
 (2) Debian/GNU OS
 (3) Distro Crunchbang Waldorf
 (4) x-terminal-emulator -T 'Bunsen Labs'
 
+***
 ----
 
-==== PSY-COM ====
+# ==== PSY-COM ====
 
-== PROTOKOL A1 ==
+## == PROTOKOL A1 ==
 Common Cause Field Manual
 SKOGEN
 Industirell Välfärd
@@ -60,9 +62,11 @@ Hur kan vi acceptera att det finns flera olika vägar att leva
 Hur kan vi nå en nivå av republikanska rörelser som främjar frihet
 Hur kan vi öppna stängda dörrar och undvika statlig censurering
 
+
+***
 ----
 
-==== EU-COM ====
+# ==== EU-COM ====
 
 beaktande av miljöbalk
 beaktande av EC
