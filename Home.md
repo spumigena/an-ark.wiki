@@ -9,10 +9,8 @@ git push -u origin master
 
 # ====  Anarkens Direktiv ====
 ## ==  AD2015-07-15 22:41:15 ==
-
 ***
 ----
-
 ### GHS-COM
 	Dept. Transmission
 ### PSY-COM
@@ -28,7 +26,6 @@ git push -u origin master
 	Svenska Unionen
 ***	
 ----
-
 # ==== GHS-COM ====
 
 ## == Bunsen Labs ==
@@ -37,10 +34,8 @@ git push -u origin master
 2. Debian/GNU OS
 3. Distro Crunchbang Waldorf
 4. x-terminal-emulator -T 'Bunsen Labs'
-
 ***
 ----
-
 # ==== PSY-COM ====
 
 ## == PROTOKOL A1 ==
@@ -61,11 +56,8 @@ git push -u origin master
 * Hur kan vi upptäcka fler färdigheter
 * Hur kan främjar föreningslivet frihet och jämlikhet
 * Hur öppnar vi stängda dörrar utan intrång
-
-
 ***
 ----
-
 # ==== EU-COM ====
 
 * beaktande av miljöbalk
@@ -79,7 +71,11 @@ git push -u origin master
 * Naturlig Hantverk
 * Tung Industri
 * Industriellt Hantverk
-
-PSY-COM
-Sekreteraren
-Nod
+***
+----
+##### KOM
+	PSY-COM
+	Sekreteraren
+	Nod
+***
+----
