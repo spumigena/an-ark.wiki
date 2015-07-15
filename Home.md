@@ -73,7 +73,7 @@ git push -u origin master
 * Industriellt Hantverk
 ***
 ----
-##### KOM
+### KOM
 	PSY-COM
 	Sekreteraren
 	Nod
