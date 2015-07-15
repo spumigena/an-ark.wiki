@@ -44,23 +44,23 @@ git push -u origin master
 # ==== PSY-COM ====
 
 ## == PROTOKOL A1 ==
-Common Cause Field Manual
-SKOGEN
-Industirell Välfärd
-Technokratisk Folk Republik
-Klimatologi
-Klimatobservation
-Klimatadaption
-Permakultur
-Hantverk
-Hampa
+* Common Cause Field Manual
+* SKOGEN
+* Industirell Välfärd
+* Technokratisk Folk Republik
+* Klimatologi
+* Klimatobservation
+* Klimatadaption
+* Permakultur
+* Hantverk
+* Hampa
 
-Values and Code of Conduct
-Hur kan vi nå en gemensam förståelse för varandra
-Hur kan vi sluta dominera varandra
-Hur kan vi acceptera att det finns flera olika vägar att leva
-Hur kan vi nå en nivå av republikanska rörelser som främjar frihet
-Hur kan vi öppna stängda dörrar och undvika statlig censurering
+1. Values and Code of Conduct
+* Hur kan vi visar vi förståelse för varandra
+* Hur kan vi respektera varandra
+* Hur kan vi upptäcka fler färdigheter
+* Hur kan främjar föreningslivet frihet och jämlikhet
+* Hur öppnar vi stängda dörrar utan intrång
 
 
 ***
@@ -68,14 +68,18 @@ Hur kan vi öppna stängda dörrar och undvika statlig censurering
 
 # ==== EU-COM ====
 
-beaktande av miljöbalk
-beaktande av EC
-beaktande av EP
-beaktande av EG
-beaktande av RD
+* beaktande av miljöbalk
+* beaktande av EC
+* beaktande av EP
+* beaktande av EG
+* beaktande av RD
 
-befolkning av jorden
-Naturlig Industri
-Naturlig Hantverk
-Tung Industri
-Industriellt Hantverk
+* befolkning av jorden
+* Naturlig Industri
+* Naturlig Hantverk
+* Tung Industri
+* Industriellt Hantverk
+
+PSY-COM
+Sekreteraren
+Nod
