@@ -7,45 +7,61 @@ git commit -m "first commit"
 git remote add origin https://github.com/spumigena/an-ark.git
 git push -u origin master
 
-# ====  Anarkens Direktiv ====
+# ====  anark-direktiv ====
 ## ==  AD2015-07-15 22:41:15 ==
 
 ***
 
-### GHS-COM
+### GHS-COM PSY-COM EU-COM US-COM SWE-COM
 	Dept. Transmission
-### PSY-COM
-	FEMMEN
-### EU-COM
+	anark-GSG-FEMMEN
 	Europeiska Kon-federationen
 	Europeiska Federationen
 	Europeiska Unionen
-	
-### SWE-COM
 	Göteborgs Universitet
 	Konungariket Sverige
 	Svenska Unionen
 
 ***	
-
-# ==== GHS-COM ====
-
+# ==== PSY-COM ====
 ## == Bunsen Labs ==
  
-1. Linux/Unix Kernel 
-2. Debian/GNU OS
-3. Distro Crunchbang Waldorf
-4. x-terminal-emulator -T 'Bunsen Labs'
+BunsenLabs GNU/Linux 8.1 (Hydrogen)
+Debian GNU/Linux 8.1 (jessie) and CrunchBang (waldorf)
 
+A Live ISO, suitable for transferring to USB or DVD, using custom configurations and scripts to create an Openbox-based desktop environment.
+BunsenLabs GNU/Linux could possibly make your computer go "Mee-mee-mee mee! MEEP!" Therefore BunsenLabs GNU/Linux comes with ABSOLUTELY NO WARRANTY, to the extent permitted by applicable law.
+Some of the software installed...
+    iceweasel
+    nm-applet
+    leafpad
+    thunar
+    terminator
+    gmrun
+    dmenu
+    mpv
+    audacious
+    file-roller
+    htop
+    mirage
+    gparted
+    synaptic
+    gdebi
+GET IT!
+32 bit: http://pkg.2ion.eu/torrents/bl-live-alp … so.torrent
+64 bit: http://pkg.2ion.eu/torrents/bl-live-alp … so.torrent
+Please help us seed.
+If you want to logout of the Live session...
+user: user
+password: live
 ***
-
-# ==== PSY-COM ====
 
 ## == PROTOKOL A1 ==
 * Common Cause Field Manual
 * SKOGEN
-* Industirell Välfärd
-* Technokratisk Folk Republik
+* Industriell Välfärd
+* Techno-gaianism
+* Folk Republik
 * Klimatologi
 * Klimatobservation
 * Klimatadaption
@@ -54,10 +70,10 @@ git push -u origin master
 * Hampa
 
 1. Values and Code of Conduct
-* Hur kan vi visar vi förståelse för varandra
-* Hur kan vi respektera varandra
-* Hur kan vi upptäcka fler färdigheter
-* Hur kan främjar föreningslivet frihet och jämlikhet
+* Hur visar vi förståelse för varandra
+* Hur respekterar man andras varande
+* Hur upptäcker och utvecklar vi våra färdigheter och förmågor
+* Hur främjar vi föreningsliv, frihet och jämlikhet
 * Hur öppnar vi stängda dörrar utan intrång
 
 ***
